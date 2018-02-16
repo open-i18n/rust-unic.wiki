@@ -1,4 +1,4 @@
-UNIC has the ambition goal to provide most of the functionalities provided by ICU. Here, we keep track of this goal.
+UNIC has the ambition goal to provide most of the functionalities provided by [ICU](http://site.icu-project.org/). Here, we keep track of this goal.
 
 ICU API Reference: http://icu-project.org/apiref/icu4c/
 
